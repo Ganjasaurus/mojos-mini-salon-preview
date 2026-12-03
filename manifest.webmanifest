@@ -1,0 +1,11 @@
+{
+  "name": "House of Mojos Mini Salon",
+  "short_name": "Mini Salon",
+  "description": "Cut, style, colour and wash hair in the Mini Salon.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f2",
+  "theme_color": "#fbf8f2",
+  "icons": [{ "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
